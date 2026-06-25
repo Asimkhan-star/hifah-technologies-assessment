@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earnings Dashboard</title>
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+
+<div class="dashboard">
+<!-- Sidebar -->
+<aside class="sidebar">
+
+    <div class="logo">
+        <h2>Earnings Dashboard</h2>
+    </div>
+
+    <nav class="sidebar-menu">
+
+        <a href="#" class="menu-item active">
+            <i class="fa-solid fa-table-columns"></i>
+            <span>Overview</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <i class="fa-solid fa-car"></i>
+            <span>Driver</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <i class="fa-solid fa-users"></i>
+            <span>Clients</span>
+        </a>
+<a href="../index.html" class="menu-item">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    <span>Logout</span>
+</a>
+    </nav>
+
+</aside>
+
+<!-- Main Content -->
+<main class="main-content">
+
+    <div class="top-bar">
+
+        <button class="btn-light">
+            <i class="fa-solid fa-plus"></i>
+            Add Client
+        </button>
+
+        <button class="btn-primary">
+            <i class="fa-solid fa-plus"></i>
+            Add Driver
+        </button>
+
+    </div>
+
+    <h2 class="page-title">Dashboard Overview</h2>
+
+    <div class="stats-cards">
+
+        <div class="stat-card">
+            <div>
+                <p>Total Call</p>
+                <h3>1,245</h3>
+            </div>
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div>
+                <p>Total Rems</p>
+                <h3>970</h3>
+            </div>
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div>
+                <p>Total RPM</p>
+                <h3>2.5M</h3>
+            </div>
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-gauge"></i>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div>
+                <p>Total PRI</p>
+                <h3>450</h3>
+            </div>
+
+            <div class="stat-icon">
+                <i class="fa-solid fa-pen"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="tables-section">
+
+        <!-- Driver Table -->
+        <div class="table-card">
+
+            <div class="table-header">
+                <h3>List of Driver</h3>
+                <a href="#">View All</a>
+            </div>
+
+            <div class="driver-tabs">
+                <button class="tab active-tab">Active</button>
+                <button class="tab">Inactive</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Password</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Guy Hawkins</td>
+                        <td>tim.jennings@example.com</td>
+                        <td><i class="fa-regular fa-eye"></i> ******</td>
+                    </tr>
+
+                    <tr>
+                        <td>Guy Hawkins</td>
+                        <td>tim.jennings@example.com</td>
+                        <td><i class="fa-regular fa-eye"></i> ******</td>
+                    </tr>
+
+                    <tr>
+                        <td>Guy Hawkins</td>
+                        <td>tim.jennings@example.com</td>
+                        <td><i class="fa-regular fa-eye"></i> ******</td>
+                    </tr>
+
+                    <tr>
+                        <td>Guy Hawkins</td>
+                        <td>tim.jennings@example.com</td>
+                        <td><i class="fa-regular fa-eye"></i> ******</td>
+                    </tr>
+
+                    <tr>
+                        <td>Guy Hawkins</td>
+                        <td>tim.jennings@example.com</td>
+                        <td><i class="fa-regular fa-eye"></i> ******</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+        <!-- Client Table -->
+        <div class="table-card">
+
+            <div class="table-header">
+                <h3>List of Clients</h3>
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Clients Name</th>
+                        <th>Services</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Eleanor Pena</td>
+                        <td>
+                            <span class="service seo">Seo</span>
+                            <span class="service design">UI/UX Design</span>
+                            <span class="service web">Web Development</span>
+                            <span class="service consulting">Consulting</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Eleanor Pena</td>
+                        <td>
+                            <span class="service seo">Seo</span>
+                            <span class="service design">UI/UX Design</span>
+                            <span class="service web">Web Development</span>
+                            <span class="service consulting">Consulting</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Eleanor Pena</td>
+                        <td>
+                            <span class="service seo">Seo</span>
+                            <span class="service design">UI/UX Design</span>
+                            <span class="service web">Web Development</span>
+                            <span class="service consulting">Consulting</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Eleanor Pena</td>
+                        <td>
+                            <span class="service seo">Seo</span>
+                            <span class="service design">UI/UX Design</span>
+                            <span class="service web">Web Development</span>
+                            <span class="service consulting">Consulting</span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</main>
+</div>
+<script src="../assets/js/dashboard.js"></script>
+</body>
+</html>
